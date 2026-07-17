@@ -1,0 +1,69 @@
+version: "4.1"
+name: Project
+type: C51
+deviceName: null
+packDir: null
+srcDirs: []
+virtualFolder:
+  name: <virtual_root>
+  files: []
+  folders:
+    - name: Source Group 1
+      files:
+        - path: main.c
+      folders:
+        - name: include
+          files: []
+          folders:
+            - name: Delay
+              files:
+                - path: include/Delay/Delay.c
+                - path: include/Delay/Delay.h
+              folders: []
+            - name: LCD1602
+              files:
+                - path: include/LCD1602/LCD1602.c
+                - path: include/LCD1602/LCD1602.h
+              folders: []
+            - name: MatrixKeyboard
+              files:
+                - path: include/MatrixKey/MatrixKey.c
+                - path: include/MatrixKey/MatrixKey.h
+              folders: []
+dependenceList: []
+outDir: build
+miscInfo:
+  uid: a82f81c2f08e5b7b5ad6c7880d5a53d3
+targets:
+  Target 1:
+    cppPreprocessAttrs:
+      defineList: []
+      incList:
+        - ../../../../tool/keil/keil_C51/C51/INC/Atmel
+        - include
+      libList: []
+    excludeList: []
+    toolchain: Keil_C51
+    toolchainConfigMap:
+      Keil_C51:
+        options:
+          version: 2
+          afterBuildTasks: []
+          asm-compiler: {}
+          beforeBuildTasks: []
+          c/cpp-compiler:
+            optimization-level: level-8
+            optimization-type: SPEED
+          global:
+            ram-mode: SMALL
+            rom-mode: LARGE
+          linker:
+            misc-controls: ""
+            output-format: elf
+            remove-unused: true
+    uploadConfigMap:
+      Custom:
+        bin: ""
+        commandLine: ""
+        eraseChipCommand: ""
+    uploader: Custom
